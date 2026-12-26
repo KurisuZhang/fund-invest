@@ -1,0 +1,24 @@
+# Private personal financial data (NEVER commit!)
+*.xlsx
+*.xls
+*.csv
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+fund-tracker/data/
+*.pdf
+
+# Compiled macOS native binaries (rebuild locally with swiftc)
+fund-tracker/tools/vision_ocr
+fund-tracker/tools/oppo_crawler
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.log
+*.bak
