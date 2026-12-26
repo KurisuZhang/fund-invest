@@ -1,18 +1,11 @@
-# Private personal financial data (NEVER commit!)
-*.xlsx
-*.xls
-*.csv
-*.db
-*.db-journal
-*.db-wal
-*.sqlite
-*.sqlite3
-fund-tracker/data/
-*.pdf
-
-# Compiled macOS native binaries (rebuild locally with swiftc)
+# Compiled macOS native binaries (auto-compiled on first launch by 启动基金看板.command)
 fund-tracker/tools/vision_ocr
 fund-tracker/tools/oppo_crawler
+
+# SQLite transient journal files
+*.db-journal
+*.db-wal
+*.db-shm
 
 # Python & OS artifacts
 __pycache__/
